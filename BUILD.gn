@@ -178,6 +178,7 @@ template("glslang_sources_common") {
       "glslang/Include/visibility.h",
       "glslang/MachineIndependent/Constant.cpp",
       "glslang/MachineIndependent/InfoSink.cpp",
+      "glslang/MachineIndependent/HotReloadBindingMap.cpp",
       "glslang/MachineIndependent/Initialize.cpp",
       "glslang/MachineIndependent/Initialize.h",
       "glslang/MachineIndependent/IntermTraverse.cpp",
@@ -223,6 +224,7 @@ template("glslang_sources_common") {
       "glslang/MachineIndependent/reflection.cpp",
       "glslang/MachineIndependent/reflection.h",
       "glslang/OSDependent/osinclude.h",
+      "glslang/Public/HotReloadBindingMap.h",
       "glslang/Public/ShaderLang.h",
     ]
 

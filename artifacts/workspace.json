@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid73005",
+  "B": "/home/dev/feedback/uid73005",
+  "sha": "831f36b316f2c0b14218e3e00e781bc7d8f8d7fb",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "KhronosGroup",
+    "repo": "glslang",
+    "sha": "831f36b316f2c0b14218e3e00e781bc7d8f8d7fb"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "glslang",
+    "cloneUrl": "https://github.com/RobertaWilde/glslang.git"
+  },
+  "at": "2026-12-07T22:33:03.259Z"
+}

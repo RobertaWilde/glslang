@@ -66,6 +66,7 @@ set(MACHINEINDEPENDENT_SOURCES
     MachineIndependent/Constant.cpp
     MachineIndependent/iomapper.cpp
     MachineIndependent/InfoSink.cpp
+    MachineIndependent/HotReloadBindingMap.cpp
     MachineIndependent/Initialize.cpp
     MachineIndependent/IntermTraverse.cpp
     MachineIndependent/Intermediate.cpp
@@ -151,6 +152,7 @@ set(GLSLANG_SOURCES
 
 set(GLSLANG_HEADERS
     Public/ShaderLang.h
+    Public/HotReloadBindingMap.h
     Include/arrays.h
     Include/BaseTypes.h
     Include/Common.h
@@ -260,6 +262,7 @@ if(GLSLANG_ENABLE_INSTALL)
     set(PUBLIC_HEADERS
         Public/ResourceLimits.h
         Public/ShaderLang.h
+        Public/HotReloadBindingMap.h
         Public/resource_limits_c.h
         Include/glslang_c_interface.h
         Include/glslang_c_shader_types.h

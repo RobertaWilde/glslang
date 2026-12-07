@@ -7,6 +7,7 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 * Deprecate the HLSL front-end. It will be removed at the next major version.
   See issue #4210 for details.
+* Add semantic-key based hot-reload binding mapping with reusable rows, conflict reports, reflected binding extraction, and transactional old-program fallback.
 
 ## 16.7.0 2026-12-01
 

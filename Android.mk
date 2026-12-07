@@ -85,6 +85,7 @@ LOCAL_SRC_FILES:= \
 		glslang/MachineIndependent/Constant.cpp \
 		glslang/MachineIndependent/glslang_tab.cpp \
 		glslang/MachineIndependent/InfoSink.cpp \
+		glslang/MachineIndependent/HotReloadBindingMap.cpp \
 		glslang/MachineIndependent/Initialize.cpp \
 		glslang/MachineIndependent/Intermediate.cpp \
 		glslang/MachineIndependent/intermOut.cpp \
